@@ -1,0 +1,1 @@
+Login as a user. On the right side of the page, under the progress wheel, is an option to log a new run. Fill out the fields, and upon submitting, you will be navigated back to your profile. If you scroll down, you will find the newly created run in your profile, which you can click on to expand details. 
