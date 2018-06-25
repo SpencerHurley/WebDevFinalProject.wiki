@@ -1,1 +1,1 @@
-Delete user
+While logged in as admin/admin, go to the profile tab, and then click the "admin" button to navigate to the admin page. Click on a given user, and you will be able to see a "delete" button. Press this button, and you will be navigated back to the list of users - note that the user you deleted is no longer there. 
