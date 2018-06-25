@@ -1,1 +1,1 @@
-UserToUser
+My User to User relationship does not exist at this time.
