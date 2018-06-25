@@ -1,1 +1,1 @@
-My User to User relationship does not exist at this time.
+Navigate to home page. On the right side, you will see a list of runs. Click on one to navigate to the run page. You have the option to "star" somebody's run - click that button, and you will see the star count of the run update. 
