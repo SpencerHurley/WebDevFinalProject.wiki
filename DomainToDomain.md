@@ -1,0 +1,5 @@
+While logged in, navigate to the Explore Runs page using the navigation bar. Enter a city, such as "Boston", and click on one of the results. This will lead you to a more detailed page of the ExploreSegment. Save it to your profile. Then, navigate back to your profile. You will see that the saved Route is at the bottom of your page. 
+
+Now, scroll up to the top of your profile page. On the right side, click the button to log a new run. At the bottom of the page, just above the submit button, is a dropdown menu. Click on it, and you will see an option to set the route as the route that you saved to your profile. Submit/save your run.
+
+Now that you are back on the profile page, click on the run that you've just created. You will see in the run page that it has an ExploreSegment associated with it, which you can click on to see the details. 
