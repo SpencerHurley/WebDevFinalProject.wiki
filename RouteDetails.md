@@ -1,0 +1,1 @@
+After clicking on a specific Route, you will be able to see more detailed information such as distance, elevation change, and more. If logged in, click the "Save Route to Profile" button to save this route. 
