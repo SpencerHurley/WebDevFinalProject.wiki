@@ -1,1 +1,1 @@
-Use navigation bar to go to "Explore Routes". There, enter a city name. The page will be populated with running routes near that city. Click on a route to see more detailed information. If you are logged in, you can save the route, and it will appear under your profile. 
+Use navigation bar to go to "Explore Routes". There, enter a city name. The page will be populated with running routes near that city. Click on a route to see more detailed information. 
