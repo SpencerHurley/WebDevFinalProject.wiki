@@ -1,0 +1,1 @@
+When logged in, click on your team, which will bring you to the team viewer page. This will list all the people on your team. You can click on their profile to view their information. 
