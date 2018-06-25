@@ -1,1 +1,1 @@
-List Users
+While logged in as admin/admin, go to the profile tab, and then click the "admin" button to navigate to the admin page. Here is a list of all the users.
