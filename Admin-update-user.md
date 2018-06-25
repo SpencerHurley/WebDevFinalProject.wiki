@@ -1,1 +1,1 @@
-Update user
+While logged in as admin/admin, go to the profile tab, and then click the "admin" button to navigate to the admin page. Click on a given user, and you will be able to edit their information, and hit "update" to save that information. 
