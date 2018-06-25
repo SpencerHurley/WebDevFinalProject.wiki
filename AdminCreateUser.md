@@ -1,1 +1,1 @@
-Create user
+While logged in as admin/admin, go to the profile tab, and then click the "admin" button to navigate to the admin page. At the bottom of this page is the option to create a new user. Enter any username and password and click "create user".
