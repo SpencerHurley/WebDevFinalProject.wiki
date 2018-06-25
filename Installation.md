@@ -1,0 +1,1 @@
+Clone repository, npm install. Will run on localhost:4200
