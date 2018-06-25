@@ -1,0 +1,1 @@
+When logged in, go to profile. By scrolling down, you will see all the runs that this user has completed, as well as all of the teams that this user is associated with, and the exploratory routes that this user has saved. 
